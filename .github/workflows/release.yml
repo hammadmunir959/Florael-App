@@ -1,4 +1,4 @@
-name: Build & Release CI/CD
+name: Build & Release Android CI/CD
 
 on:
   push:
@@ -87,45 +87,9 @@ jobs:
           name: release-aab
           path: build/app/outputs/bundle/release/app-release.aab
 
-  build-ios:
-    name: Build iOS Runner (Unsigned)
-    needs: test
-    runs-on: macos-latest
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
-
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Set up Flutter
-        uses: subosito/flutter-action@v2
-        with:
-          channel: 'stable'
-          cache: true
-
-      - name: Install Dependencies
-        run: flutter pub get
-
-      - name: Run Code Generator
-        run: flutter pub run build_runner build --delete-conflicting-outputs
-
-      - name: Build iOS App (Unsigned)
-        run: flutter build ios --release --no-codesign
-
-      - name: Compress iOS App Bundle
-        run: |
-          cd build/ios/iphoneos
-          zip -r Florael-iOS-Runner.zip Runner.app
-
-      - name: Upload iOS App Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: release-ios-runner
-          path: build/ios/iphoneos/Florael-iOS-Runner.zip
-
   create-release:
     name: Create GitHub Release
-    needs: [build-android, build-ios]
+    needs: build-android
     runs-on: ubuntu-latest
     if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
     permissions:
@@ -147,19 +111,12 @@ jobs:
           name: release-aab
           path: ./artifacts/
 
-      - name: Download iOS Artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: release-ios-runner
-          path: ./artifacts/
-
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: |
             ./artifacts/app-release.apk
             ./artifacts/app-release.aab
-            ./artifacts/Florael-iOS-Runner.zip
           generate_release_notes: true
           draft: false
           prerelease: false
