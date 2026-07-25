@@ -1,4 +1,4 @@
-# Florael-App
+# Floreal-App
 
 > **A Privacy-First, Offline-Capable Menstrual Cycle & Holistic Wellness Tracking Application built with Flutter.**
 
@@ -100,8 +100,8 @@ lib/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/hammadmunir959/Florael-App.git
-   cd Florael-App
+   git clone https://github.com/hammadmunir959/Floreal-App.git
+   cd Floreal-App
    ```
 
 2. **Install dependencies**:
