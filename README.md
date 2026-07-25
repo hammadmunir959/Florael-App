@@ -2,6 +2,17 @@
 
 > **A Privacy-First, Offline-Capable Menstrual Cycle & Holistic Wellness Tracking Application built with Flutter.**
 
+[**Download Latest Android APK**](https://github.com/hammadmunir959/Florael-App/releases/latest/download/app-release.apk) | [**View All Releases & App Bundles**](https://github.com/hammadmunir959/Florael-App/releases)
+
+---
+
+## Download & Installation
+
+Download the latest Android APK directly to your mobile device:
+
+- **[Download Latest Android APK (app-release.apk)](https://github.com/hammadmunir959/Florael-App/releases/latest/download/app-release.apk)**
+- **[View All Releases (APK & AAB)](https://github.com/hammadmunir959/Florael-App/releases)**
+
 ---
 
 ## Overview
