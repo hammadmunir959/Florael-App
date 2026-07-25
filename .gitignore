@@ -1,0 +1,42 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+
+# Flutter / Dart build outputs
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+analyze_output.txt
+widget_test_output.txt
+
+# Symbolication & Obfuscation
+*.symbols
+*.map.json
+
+# Android Studio / Gradle outputs
+android/app/debug
+android/app/profile
+android/app/release
+android/.gradle
+android/captures

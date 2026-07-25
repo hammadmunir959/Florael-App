@@ -1,0 +1,36 @@
+[
+  {
+    "cardKey": "did_you_know_follicular",
+    "title": "Follicular Phase Energy",
+    "subtitle": "Did you know?",
+    "bodyText": "Your energy levels usually peak during this phase as estrogen rises. It's a great time for high-intensity workouts!",
+    "cardType": "info",
+    "trackingModes": ["justTracking", "ttc", "avoidPregnancy"],
+    "phases": ["follicular"],
+    "priority": 50,
+    "isActive": true
+  },
+  {
+    "cardKey": "ttc_fertile_window",
+    "title": "Fertile Window Approaching",
+    "subtitle": "Action Plan",
+    "bodyText": "You are nearing your fertile window. Keep tracking your BBT and consider using ovulation tests to maximize your chances.",
+    "cardType": "action",
+    "trackingModes": ["ttc"],
+    "priority": 80,
+    "actionRoute": "/log",
+    "isActive": true
+  },
+  {
+    "cardKey": "pms_self_care",
+    "title": "Luteal Phase Self-Care",
+    "subtitle": "Wellness",
+    "bodyText": "You might experience PMS symptoms soon. Remember to stay hydrated and get plenty of rest.",
+    "cardType": "info",
+    "trackingModes": ["justTracking", "ttc", "avoidPregnancy"],
+    "phases": ["luteal"],
+    "requiresFlags": ["pmsDetected"],
+    "priority": 60,
+    "isActive": true
+  }
+]
