@@ -1,10 +1,10 @@
-# 🌸 Florael (Floreal-App)
+# Florael (Floreal-App)
 
 > **A Privacy-First, Offline-Capable Menstrual Cycle & Holistic Wellness Tracking Application built with Flutter.**
 
 ---
 
-## 📖 Overview
+## Overview
 
 **Florael** is a modern, privacy-focused menstrual health and cycle prediction application. Built with Flutter, Riverpod, and Drift (SQLite), Florael empowers users to track their cycles, symptoms, moods, and fertility windows without compromising their personal data.
 
@@ -12,46 +12,46 @@ Unlike cloud-dependent tracking apps, **Florael operates 100% offline**. All hea
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🔄 1. Intelligent Cycle & Phase Tracking
+### 1. Intelligent Cycle & Phase Tracking
 - **Interactive Cycle Wheel**: Visualize current cycle day, phase (Menstrual, Follicular, Ovulatory, Luteal), and predicted ovulation window.
 - **Adaptive Prediction Engine**: Medical-grade algorithm predicting future cycle lengths, period start dates, and fertility windows based on historical trends.
 - **Goal-Driven Dashboards**: Tailor the app interface and recommendations to specific personal goals:
-  - 🌸 **Just Tracking**: Clean, stress-free overview of upcoming cycles.
-  - ✨ **Trying to Conceive (TTC)**: Focus on fertility peak days, ovulation windows, and BBT (Basal Body Temperature) tracking.
-  - 🛡️ **Avoid Pregnancy**: Clear notifications of fertile and infertile windows.
+  - **Just Tracking**: Clean, stress-free overview of upcoming cycles.
+  - **Trying to Conceive (TTC)**: Focus on fertility peak days, ovulation windows, and BBT (Basal Body Temperature) tracking.
+  - **Avoid Pregnancy**: Clear notifications of fertile and infertile windows.
 
-### 📝 2. Daily Check-in & Comprehensive Logging
+### 2. Daily Check-in & Comprehensive Logging
 - Log flow intensity (Light, Medium, Heavy, Spotting).
 - Track physical symptoms (Cramps, Headache, Bloating, Acne, Fatigue, Nausea, Backache).
 - Log moods and energy levels (Happy, Anxious, Irritable, Energetic, Tired, Calm).
 - Record cervical mucus types, sexual activity, and custom notes.
 
-### 📊 3. Health Insights & Doctor-Ready Reports
+### 3. Health Insights & Doctor-Ready Reports
 - **Interactive Charts**: Powered by `fl_chart` to analyze cycle length variations, symptom frequency, and temperature shifts over time.
 - **Automated Health Insights**: Dynamic advice tailored to the user's active phase and logged symptoms.
 - **Export Medical PDF**: Generate comprehensive PDF reports formatted for medical consultations, exportable directly to files or shared via `share_plus`.
 - **CSV Data Export**: Full control over data backup and export.
 
-### 🔔 4. Smart Notifications & Reminders
+### 4. Smart Notifications & Reminders
 - Discreet period start reminders.
 - Ovulation & fertile window alerts.
 - Daily check-in prompts and contraceptive/medication reminders.
 - Scheduled locally via `flutter_local_notifications` and `workmanager` without external servers.
 
-### 📚 5. Educational Hub
+### 5. Educational Hub
 - In-app curated articles on menstrual hygiene, hormone health, cycle phases, and reproductive health.
 - Formatted markdown article reader powered by `flutter_markdown`.
 
-### 🔒 6. Uncompromising Security & Privacy
+### 6. Uncompromising Security & Privacy
 - **100% Offline-First**: No user accounts required, zero external cloud synchronization, zero telemetry or data broker tracking.
 - **Biometric Security**: Protect app access with device Fingerprint/FaceID or PIN code via `local_auth`.
 - **Secure Key Storage**: Key configuration data encrypted with `flutter_secure_storage`.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technologies Used |
 | :--- | :--- |
@@ -66,7 +66,7 @@ Unlike cloud-dependent tracking apps, **Florael operates 100% offline**. All hea
 
 ---
 
-## 📂 Project Architecture
+## Project Architecture
 
 ```
 lib/
@@ -88,7 +88,7 @@ lib/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -122,7 +122,7 @@ lib/
 
 ---
 
-## 🧪 Testing & Verification
+## Testing & Verification
 
 To run unit and integration tests across prediction engine, database DAOs, and notification schedulers:
 
@@ -132,6 +132,6 @@ flutter test
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
